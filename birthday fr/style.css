@@ -1,0 +1,328 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f8f8;
+    color:#222;
+    overflow-x:hidden;
+}
+
+/* HERO */
+
+.hero{
+    width:100%;
+    height:100vh;
+    background:
+        linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+        url("images/photo.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.overlay{
+    animation:fadeIn 2s ease;
+}
+
+.hero h3{
+    color:#FFD700;
+    font-size:25px;
+}
+
+.hero h1{
+    font-family:'Great Vibes',cursive;
+    font-size:85px;
+    color:white;
+    margin:10px 0;
+}
+
+.hero h2{
+    color:#FFD700;
+    margin-bottom:20px;
+}
+
+.hero p{
+    color:white;
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+button{
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:#FFD700;
+    color:black;
+    font-size:17px;
+    cursor:pointer;
+    transition:.4s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+/* MESSAGE */
+
+.message{
+    padding:80px 12%;
+    background:white;
+}
+
+.message h2{
+    text-align:center;
+    color:#c89b00;
+    margin-bottom:30px;
+    font-size:40px;
+}
+
+.message p{
+    max-width:900px;
+    margin:auto;
+    line-height:2;
+    text-align:center;
+    font-size:18px;
+}
+
+/* GALLERY */
+
+.gallery{
+    padding:80px 10%;
+    background:#faf6e9;
+}
+
+.gallery h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#c89b00;
+}
+
+.photos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.photos img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+    transition:.4s;
+}
+
+.photos img:hover{
+    transform:scale(1.05);
+}
+
+.placeholder{
+    height:320px;
+    border:4px dashed gold;
+    border-radius:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    font-size:26px;
+    color:#777;
+    background:white;
+}
+
+/* CAKE */
+
+.cake{
+    padding:90px 20px;
+    text-align:center;
+    background:white;
+}
+
+.cake h2{
+    color:#c89b00;
+    margin-bottom:20px;
+}
+
+.birthday-cake{
+    font-size:130px;
+    animation:bounce 2s infinite;
+}
+
+/* FOOTER */
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes bounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero h2{
+    font-size:22px;
+}
+
+.message h2{
+    font-size:30px;
+}
+
+.message p{
+    font-size:16px;
+}
+
+.photos{
+    grid-template-columns:1fr;
+}
+
+}
+/* Floating Hearts */
+.heart{
+position:fixed;
+bottom:-40px;
+z-index:999;
+animation:floatHeart linear forwards;
+pointer-events:none;
+}
+
+@keyframes floatHeart{
+
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:1;
+}
+
+100%{
+transform:translateY(-110vh) rotate(360deg);
+opacity:0;
+}
+
+}
+
+/* Balloons */
+
+.balloon{
+position:fixed;
+bottom:-60px;
+z-index:998;
+pointer-events:none;
+animation:balloonUp linear forwards;
+}
+
+@keyframes balloonUp{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh);
+opacity:0;
+}
+
+}
+
+/* Fireworks */
+
+.firework{
+
+position:fixed;
+animation:explode 1s ease;
+pointer-events:none;
+z-index:1000;
+
+}
+
+@keyframes explode{
+
+0%{
+transform:scale(.2);
+opacity:1;
+}
+
+100%{
+transform:scale(2.5);
+opacity:0;
+}
+
+}
+
+/* Gift Section */
+
+.gift-section{
+
+padding:100px 20px;
+text-align:center;
+background:#fff;
+
+}
+
+.gift-box{
+
+font-size:120px;
+cursor:pointer;
+transition:.5s;
+
+}
+
+.gift-box:hover{
+
+transform:scale(1.2) rotate(10deg);
+
+}
+
+#giftMessage{
+
+margin-top:30px;
+font-size:28px;
+font-weight:bold;
+color:#d4af37;
+
+}
+
+#clock{
+
+font-size:22px;
+margin:20px 0;
+color:#FFD700;
+
+}
+
+footer h2{
+    color: #c89b00;
+}
